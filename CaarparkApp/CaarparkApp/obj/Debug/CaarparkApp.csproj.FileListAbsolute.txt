@@ -1,0 +1,10 @@
+C:\prj\CaarparkApp\CaarparkApp\bin\Debug\CaarparkApp.exe.config
+C:\prj\CaarparkApp\CaarparkApp\bin\Debug\CaarparkApp.exe
+C:\prj\CaarparkApp\CaarparkApp\bin\Debug\CaarparkApp.pdb
+C:\prj\CaarparkApp\CaarparkApp\obj\Debug\CaarparkApp.csprojResolveAssemblyReference.cache
+C:\prj\CaarparkApp\CaarparkApp\obj\Debug\CaarparkApp.Form1.resources
+C:\prj\CaarparkApp\CaarparkApp\obj\Debug\CaarparkApp.Properties.Resources.resources
+C:\prj\CaarparkApp\CaarparkApp\obj\Debug\CaarparkApp.csproj.GenerateResource.Cache
+C:\prj\CaarparkApp\CaarparkApp\obj\Debug\CaarparkApp.exe
+C:\prj\CaarparkApp\CaarparkApp\obj\Debug\CaarparkApp.pdb
+C:\prj\CaarparkApp\CaarparkApp\bin\Debug\CommsUtil.dll

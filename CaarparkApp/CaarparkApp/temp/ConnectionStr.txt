@@ -1,0 +1,7 @@
+<configuration>
+  <connectionStrings>
+    <add name="SampleDBConnection"
+         connectionString="Data Source=(LocalDB)\MSSQLLocalDB; AttachDbFilename=C:\temp\SampleDB.mdf;Integrated Security=True;Connect Timeout=30"
+        providerName="System.Data.SqlClient" />
+  </connectionStrings>  
+</configuration>
